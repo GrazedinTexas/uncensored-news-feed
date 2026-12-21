@@ -1,15 +1,5 @@
-# Uncensored Feed
+# This repository has been cleared
 
-A simple Drudge Report-style aggregator for current events from X and independent sources.
+The uncensored news feed site was removed at the owner's request and was never published.
 
-## Live site
-Once GitHub Pages is enabled (Settings → Pages → main branch / root), it will be available at:
-https://grazedintexas.github.io/uncensored-news-feed/
-
-## Features
-- Classic multi-column headline layout
-- Live RSS from ZeroHedge, Just the News, and others via public proxy
-- Direct links to X live searches and key accounts
-- No accounts, no tracking, pure client-side
-
-Refresh the page for the latest headlines.
+No live site exists.
